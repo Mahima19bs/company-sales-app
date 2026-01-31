@@ -1,0 +1,40 @@
+.chat-app{
+  background-color: rgb(2, 2, 58);
+  width:1500px;
+  height:1000px;
+  display: flex;
+  justify-content: center;
+}
+.login-box{
+  width:500px;
+  height:400px;
+  border: 1px solid rgb(75, 76, 100);
+  background-color: rgb(75, 76, 100);
+  align-items: center;
+  margin-top: 57px;
+  border-radius: 5px;
+  color: aliceblue;
+}
+.Inside-styling{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:20px
+}
+.input-box{
+  width:300px;
+  height:50px;
+}
+.login-send-button{
+  width:200px;
+  height:50px;
+  color:white;
+  background-color: rgb(45, 45, 231);
+  border-radius: 20px;
+  border:1px solid blue
+}
+.error{
+  color:red;
+  padding-bottom: 10px;
+}
